@@ -1,13 +1,19 @@
 ﻿// app_server/routes/index.js
-var express = require('express');
-var router = express.Router();
-var ctrlMain = require('../controllers/main');
+const express = require('express');
+const router  = express.Router();
 
-router.get('/', ctrlMain.index);
-router.get('/about', ctrlMain.about);
+const ctrlMain   = require('../controllers/main');
+const travelCtrl = require('../controllers/travel');
+
+// main pages
+router.get('/',        ctrlMain.index);
+router.get('/about',   ctrlMain.about);
 router.get('/contact', ctrlMain.contact);
-router.get('/news', ctrlMain.news);
-router.get('/meals', ctrlMain.meals);
-router.get('/rooms', ctrlMain.rooms);
+router.get('/news',    ctrlMain.news);
+router.get('/meals',   ctrlMain.meals);
+router.get('/rooms',   ctrlMain.rooms);
+
+// travel page (HBS/JSON)
+router.get('/travel',  travelCtrl.travelList);
 
 module.exports = router;

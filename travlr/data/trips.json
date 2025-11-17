@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Gale Reef",
+    "image": "reef1.jpg",
+    "description": "Gale Reef — Sed at augue lorem. In sit amet placerat arcu. Mauris volutpat ipsum ac justo mollis vel vestibulum orci gravida."
+  },
+  {
+    "name": "Dawson’s Reef",
+    "image": "reef2.jpg",
+    "description": "Dawson’s Reef — Vestibulum sit amet porttitor odio. Nulla facilisi. Fusce at pretium felis."
+  },
+  {
+    "name": "Claire’s Reef",
+    "image": "reef3.jpg",
+    "description": "Claire’s Reef — Sed consequat libero ut turpis venenatis at aliquam risus semper."
+  },
+  {
+    "name": "Seadriver’s Reef",
+    "image": "reef4.jpg",
+    "description": "Seadriver’s Reef — Etiam convallis mi vel risus pretium sodales. Etiam nunc lorem ullamcorper vitae laoreet."
+  }
+]

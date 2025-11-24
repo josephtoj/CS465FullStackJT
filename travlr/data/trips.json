@@ -1,21 +1,41 @@
 [
   {
+    "code": "GALR210214",
     "name": "Gale Reef",
+    "length": "4 nights / 5 days",
+    "start": "2021-02-14T08:00:00.000Z",
+    "resort": "Emerald Bay, 3 stars",
+    "perPerson": "499.99",
     "image": "reef1.jpg",
     "description": "Gale Reef — Sed at augue lorem. In sit amet placerat arcu. Mauris volutpat ipsum ac justo mollis vel vestibulum orci gravida."
   },
   {
+    "code": "DSRF210320",
     "name": "Dawson’s Reef",
+    "length": "3 nights / 4 days",
+    "start": "2021-03-20T08:00:00.000Z",
+    "resort": "Dawson Bay, 3 stars",
+    "perPerson": "459.99",
     "image": "reef2.jpg",
     "description": "Dawson’s Reef — Vestibulum sit amet porttitor odio. Nulla facilisi. Fusce at pretium felis."
   },
   {
+    "code": "CLRF210403",
     "name": "Claire’s Reef",
+    "length": "5 nights / 6 days",
+    "start": "2021-04-03T08:00:00.000Z",
+    "resort": "Opal Sands, 4 stars",
+    "perPerson": "599.99",
     "image": "reef3.jpg",
     "description": "Claire’s Reef — Sed consequat libero ut turpis venenatis at aliquam risus semper."
   },
   {
+    "code": "SDRF210515",
     "name": "Seadriver’s Reef",
+    "length": "6 nights / 7 days",
+    "start": "2021-05-15T08:00:00.000Z",
+    "resort": "Seadriver Cove, 5 stars",
+    "perPerson": "699.99",
     "image": "reef4.jpg",
     "description": "Seadriver’s Reef — Etiam convallis mi vel risus pretium sodales. Etiam nunc lorem ullamcorper vitae laoreet."
   }

@@ -1,7 +1,6 @@
 {{!-- app_server/views/travel.hbs --}}
 {{!-- Renders the Travel page using trips data passed from the controller --}}
 
-
 <div id="contents">
   <div class="box">
     <div>
@@ -11,10 +10,16 @@
         <ul id="sites">
           {{#each trips}}
             <li>
-              <a href="/travel">
+              <a href="/api/trips/{{this.code}}" class="image">
                 <img src="/images/{{this.image}}" alt="{{this.name}}">
               </a>
-              <h2><a href="/travel">{{this.name}}</a></h2>
+
+              <h2>
+                <a href="/api/trips/{{this.code}}">
+                  {{this.name}}
+                </a>
+              </h2>
+
               <p>{{this.description}}</p>
             </li>
           {{/each}}

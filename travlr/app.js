@@ -4,10 +4,18 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var hbs = require('hbs');
+
 hbs.registerPartials(path.join(__dirname, 'app_server', 'views', 'partials'));
 
 var indexRouter = require('./app_server/routes/index');
 var usersRouter = require('./app_server/routes/users');
+var travelRouter = require('./app_server/routes/travel');
+
+// Bring in the database (now under app_api)
+require('./app_api/models/db');
+
+// Create variable for API routes
+var apiRouter = require('./app_api/routes/index');
 
 var app = express();
 
@@ -21,11 +29,11 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-var travelRouter = require('./app_server/routes/travel'); 
-
+// Wire up routes
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/travel', travelRouter);
+app.use('/api', apiRouter);          // <-- new API mount point
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
@@ -44,3 +52,4 @@ app.use(function(err, req, res, next) {
 });
 
 module.exports = app;
+
